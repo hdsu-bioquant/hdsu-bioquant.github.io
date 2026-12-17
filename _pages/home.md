@@ -7,7 +7,7 @@ permalink: /
 ---
 
 
-<span style="color:red;font-weight:700;font-size:20px;text-align: center">++++++++++++++++++++++++++<br>The new Research and Training Group <b>"From Omics to Mechanisms"</b> is starting with 15 PhD positions! Check the  <a href="https://rtg3251.bioquant.uni-heidelberg.de)">application website.</a><br>++++++++++++++++++++++++++</span>
+<span style="color:red;font-weight:700;font-size:20px;text-align: center">++++++++++++++++++++++++++<br>The new Research and Training Group <b>"From Omics to Mechanisms"</b> is starting with 15 PhD positions! Check the  <a href="https://rtg3251.bioquant.uni-heidelberg.de">application website.</a><br>++++++++++++++++++++++++++</span>
 
 
 Welcome to the **Computational Regulatory Omics Lab (a.k.a. CROmLab) @ IPMB** !
